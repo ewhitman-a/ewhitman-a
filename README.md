@@ -13,6 +13,6 @@ I'm always happy to connect and collaborate on research projects. Feel free to r
 
 ### 📄 Past Papers
 * [Age Structure, Savings, and Capital Accumulation: Regional Evidence from the United States](https://github.com/ewhitman-a/Past-Work/blob/main/4331_Public_Welfare.pdf) (2026)
-* [Age Structure, Savings, and Capital Accumulation: Regional Evidence from the United States](https://github.com/ewhitman-a/Past-Work/blob/main/4331_Public_Welfare.pdf) (2026)
+* [Lost in Aggregation: Wages, Fixed Effects, and Individual Migration Decisions](https://github.com/ewhitman-a/Past-Work/blob/main/3951_Migration_Paper.pdf) (2026)
 
 ### 📈 Projects
