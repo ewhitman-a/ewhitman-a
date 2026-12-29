@@ -12,6 +12,7 @@ I'm always happy to connect and collaborate on research projects. Feel free to r
 
 
 ### 📄 Past Papers
+* [Age Structure, Savings, and Capital Accumulation: Regional Evidence from the United States](https://github.com/ewhitman-a/Past-Work/blob/main/4331_Public_Welfare.pdf) (2026)
 
 
 ### 📈 Projects
