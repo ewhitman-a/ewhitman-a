@@ -4,7 +4,7 @@
 ## Hey there, I am eden 👋
 
 Master's student interested in quantitative research and econometrics.
-I'm always happy to connect and collaborate on research projects. Feel free to reach out!
+I'm always happy to connect and collaborate on research projects. Feel free to reach out at **ewhitman@falcon.bentley.edu**!
 
 **Tools:** R, Python, SQL, Stata
 
